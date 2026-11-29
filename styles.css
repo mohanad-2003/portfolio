@@ -173,6 +173,10 @@ li::marker { color: var(--accent); }
 .implementation strong { color: var(--accent); margin-inline-end: 5px; }
 .screens { margin-top: 19px; }
 .screens h4 { font-size: 1.26rem; margin-bottom: 10px; }
+.screens-overview { display: block; max-width: 680px; margin: 0 auto 18px; padding: 6px; border: 1px solid var(--edge); border-radius: 10px; background: #f6f7fd; text-align: center; }
+.screens-overview:hover { background: #efedff; border-color: #bdb7eb; }
+.screens-overview img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.screens-overview span { display: block; padding: 7px 4px 3px; color: var(--accent); font-size: .9rem; font-weight: 680; }
 .screens-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 7px; }
 .screens-grid-nabvera { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .wide-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
